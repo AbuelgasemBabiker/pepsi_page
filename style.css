@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+     font-family: "Roboto", sans-serif;
+}
+
+#home {
+    height: 100vh;
+    background: #0162be;
+    color: #fff;
+}
+
+.container {
+    margin: 0 7rem;
+    height: 100%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+nav .logo {
+    width: 50px;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+    padding: 20px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70%;
+}
+
+.content-img img {
+    width: 250px;
+}
+
+.content-text h1 {
+    margin-bottom: 10px;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.content-text h1 span {
+    font-size: 70px;
+}
+
+.content-text p {
+    font-weight: 300;
+    margin-bottom: 30px;
+    line-height: 1.4;
+    width: 60%;
+}
+
+.btn {
+    font-size: 14px;
+    padding: 10px 15px;
+    background-color: #fff;
+    border-radius: 30px;
+    color: black;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.social {
+    margin-left:  3rem;
+}
+
+.social i {
+    color: #fff;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.pepsi-typs {
+    width: 100px;
+    display: block;
+    margin: auto;
+}
